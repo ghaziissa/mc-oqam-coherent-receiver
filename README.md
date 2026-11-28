@@ -16,6 +16,11 @@ Optical Communications* (Ghazi Issa, Politecnico di Torino, 2026; supervisor Dr.
   acquisition, blind detector-gain calibration, phase protection of the timing detector, and
   carrier-phase recovery (decision-directed pretracker, then modified blind phase search).
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/receiver_chain_dark.svg">
+  <img alt="Receiver chain: polarization demultiplexing with sliding window tracking, X/Y order, coarse CFO and CFO-induced CD delay, preamble acquisition, timing recovery, carrier-phase recovery, demapping and BER" src="docs/receiver_chain_light.svg" width="100%">
+</picture>
+
 ## How to run
 
 Requirements: MATLAB (developed with R2026a) and the Signal Processing Toolbox.
@@ -70,6 +75,19 @@ The frame position is known in simulation, so frame synchronization is not part 
 `receive_samples.m` is the receiver interface for external samples: one
 post-CD-compensation frame, X and Y rows, 4 samples per symbol (2 × 32,898 samples for the
 default frame).
+
+## Timing recovery
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/timing_recovery_dark.svg">
+  <img alt="Timing recovery loop: upsampling by two, cubic Lagrange interpolator, subcarrier demux, phase protection, rail-separated Gardner detector, X/Y average and gain normalization, PI loop filter and timing correction, with the detector S-curves" src="docs/timing_recovery_light.svg" width="100%">
+</picture>
+
+The loop is in `src/receiver/timing/`: `track_timing.m` (16-symbol blocks and the PI loop
+filter), `timing_observation.m` (phase protection and the rail-separated detector),
+`extract_rails.m` (subcarrier demux and the I/Q strobes), `upsample_by_two.m` and
+`farrow_interpolator.m` (interpolation), and `calibrate_detector_gain.m` (blind gain). The
+initial timing comes from `src/receiver/acquisition/preamble_acquisition.m`.
 
 ## Polarization demultiplexing
 
@@ -127,6 +145,7 @@ offline receiver that processes whole frames.
 | `src/evaluation/score_receiver_output.m` | BER and EVM of the M-BPS output |
 | `examples/` | Usage examples and the fixture reproduction |
 | `validation/` | Tests and five stored frames with their expected error counts |
+| `docs/` | The README diagrams (light and dark versions) |
 
 ## Tests
 
