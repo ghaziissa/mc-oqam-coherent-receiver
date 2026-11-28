@@ -20,7 +20,7 @@ Optical Communications* (Ghazi Issa, Politecnico di Torino, 2026; supervisor Dr.
 
 ```matlab
 setup_receiver
-cfg = default_configuration();   % or (...)(seed)
+cfg = default_configuration();   % or default_configuration(seed)
 out = simulate_and_receive(cfg);
 out.error_counts.mbps
 out.ber.pooled_by_cpr.mbps

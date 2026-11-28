@@ -1,7 +1,8 @@
 function cfg = default_configuration(declared_seed)
 %DEFAULT_CONFIGURATION Default simulation and receiver settings.
-% CFG = ...() uses the fixed default component seeds. CFG = ...(S) derives all
-% data, noise and phase-noise seeds from S (paired-seed campaigns).
+% CFG = DEFAULT_CONFIGURATION() uses the fixed default component seeds.
+% CFG = DEFAULT_CONFIGURATION(S) derives all data, noise and phase-noise seeds
+% from S (paired-seed campaigns).
 
 % Main defaults (simulation):
 %   signal   : 1 GBd per subcarrier, 4 samples/symbol, 8192-symbol frame,
