@@ -1,0 +1,13 @@
+# MATLAB
+*.asv
+*.mex*
+slprj/
+results/
+
+# Data: only the five test fixtures in validation/fixtures are tracked
+*.mat
+!validation/fixtures/*.mat
+
+# macOS
+.DS_Store
+._*
