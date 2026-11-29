@@ -167,6 +167,13 @@ Each stored frame must be reproduced exactly: the same samples and the same erro
 The thesis also used this receiver on a simulated WDM fiber link (split-step Fourier simulation)
 and on laboratory captures. That simulation and laboratory code is not part of this repository.
 
+Laboratory setup of the experiment:
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/lab_setup_dark.svg">
+  <img alt="Laboratory setup: ECL and DP-I/Q MZM driven by a 92 GSa/s AWG, EDFA, ASE noise added through a 3-dB coupler with a VOA and an OSA, coherent receiver with an LO ECL, 100 GSa/s real-time oscilloscope, then offline DSP with this receiver" src="docs/lab_setup_light.svg" width="100%">
+</picture>
+
 ## Credits
 
 `src/channel/CD_compensation.m` is by Dario Pilori (Politecnico di Torino, 2016); see `NOTICE`.
