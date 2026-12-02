@@ -2,8 +2,9 @@
 
 Offline DSP receiver for three-subcarrier dual-polarization offset-QAM (DP-OQAM) in coherent
 optical systems, together with the simulated channel used to evaluate it. It is the code of the
-M.Sc. thesis *Design and Evaluation of DSP Algorithms for Multicarrier Offset-QAM in Coherent
-Optical Communications* (Ghazi Issa, Politecnico di Torino, 2026; supervisor Dr. Dario Pilori).
+M.Sc. thesis [*Design and Evaluation of DSP Algorithms for Multicarrier Offset-QAM in Coherent
+Optical Communications*](docs/Ghazi_Issa_MSc_Thesis_Coherent_Optical_OQAM.pdf) (Ghazi Issa,
+Politecnico di Torino, 2026; supervisor Dr. Dario Pilori).
 
 - **Timing recovery without periodically inserted pilots** (main contribution). A rail-separated
   Gardner detector evaluates I and Q on their own sampling grids, so the two rails add instead of
@@ -145,7 +146,7 @@ offline receiver that processes whole frames.
 | `src/evaluation/score_receiver_output.m` | BER and EVM of the M-BPS output |
 | `examples/` | Usage examples and the fixture reproduction |
 | `validation/` | Tests and five stored frames with their expected error counts |
-| `docs/` | The README diagrams (light and dark versions) |
+| `docs/` | The thesis PDF and the README diagrams (light and dark versions) |
 
 ## Tests
 
@@ -182,6 +183,7 @@ Laboratory setup of the experiment:
 
 G. Issa, *Design and Evaluation of DSP Algorithms for Multicarrier Offset-QAM in Coherent Optical
 Communications*, M.Sc. thesis, Politecnico di Torino, 2026.
+[PDF](docs/Ghazi_Issa_MSc_Thesis_Coherent_Optical_OQAM.pdf)
 
 ## License
 
